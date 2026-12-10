@@ -2,14 +2,6 @@
   "ssh_connections": [],
   "cli_default_open_behavior": "existing_window",
   "agent_servers": {
-    "claude-acp": {
-      "type": "custom",
-      "command": "claude-agent-acp",
-      "args": [],
-      "env": {
-        "CLAUDE_CODE_EXECUTABLE": "claude",
-      },
-    },
     "codex-acp": {
       "type": "custom",
       "command": "codex-acp",
