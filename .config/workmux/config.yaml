@@ -1,6 +1,8 @@
 agent: codex
 mode: window
 nerdfont: true
+sidebar:
+  dim_stale: false
 panes:
   - command: <agent>
     focus: true
